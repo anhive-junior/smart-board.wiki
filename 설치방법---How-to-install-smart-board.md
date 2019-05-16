@@ -1,1 +1,0 @@
-설치방법 - How to install smart-board
