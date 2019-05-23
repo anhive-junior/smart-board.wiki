@@ -70,3 +70,53 @@ screen /dev/tty.usbserial 115200
 id : pi
 password : raspberry
 ```
+
+### 네트워크 (WIFI) 연결하기
+
+- 무선 네트워크 정보 등록
+
+```
+sudo iwlist scan | grep ESSID
+```
+
+- 근처에 네트워크 (WIFI)를 찾아서 다음과 같이 정보를 등록합니다
+
+```
+SS="
+network={
+     ssid=\\\"네트워크 ID\\\"
+     psk=\\\"해당 WIFI 네트워크 패스워드\\\"
+}
+"
+sudo sh -c "echo \"$SS\" >> \/etc\/wpa_supplicant\/wpa_supplicant.conf"
+sudo cat /etc/wpa_supplicant/wpa_supplicant.conf
+ 
+sudo service dhcpcd restart
+sleep 3
+ifconfig
+```
+
+### 라즈베리파이 환경 조정
+
+- 라즈베리파이 기본 설정
+
+```
+sudo raspi-config
+```
+
+![image](https://user-images.githubusercontent.com/36920367/58284196-0b2d1f00-7de5-11e9-8a55-47f92c01483e.png)
+
+```
+- 패스워드를 변경하세요. Change your passwrod
+- hostname 변경하세요.
+- Localization Options => Change Timezone => Asia => Seoul
+- Interfacing Options => SSH Enable
+- Interfacing Options => VNC Enable
+
+# 시스템 재시작
+
+- 변경된 내용을 적용하기 위해서 시스템을 다시 시작합니다.
+
+```
+sudo reboot
+```
