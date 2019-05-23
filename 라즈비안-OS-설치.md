@@ -112,6 +112,7 @@ sudo raspi-config
 - Localization Options => Change Timezone => Asia => Seoul
 - Interfacing Options => SSH Enable
 - Interfacing Options => VNC Enable
+```
 
 # 시스템 재시작
 
