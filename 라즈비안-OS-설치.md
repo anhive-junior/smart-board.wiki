@@ -38,8 +38,8 @@ enable_uart=1
 
 # USB to Serial 드라이버 설치
 
-###Windows 7,8,10
+### Windows 7,8,10
 - [PL2303 드라이버 설치]()
 - 압축 해제 후 PL2303_Prolific_DriverInstaller_v1160.exe 설치
-###Mac
+### Mac
 - 유사
