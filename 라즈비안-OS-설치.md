@@ -52,3 +52,7 @@ enable_uart=1
 
 ![image](https://user-images.githubusercontent.com/36920367/58283573-93122980-7de3-11e9-9733-9a5a2e18d9ea.png)
 ![image](https://user-images.githubusercontent.com/36920367/58283588-9b6a6480-7de3-11e9-9811-90aee3afd342.png)
+
+- 접속된 모습
+
+![image](https://user-images.githubusercontent.com/36920367/58283611-ac1ada80-7de3-11e9-9726-9d890e422455.png)
