@@ -1,8 +1,6 @@
 # 라즈비안 OS 다운로드
 최신버전 라즈비안 다운로드 : https://downloads.raspberrypi.org/raspbian_latest
 
-***
-
 # 라즈비안 OS 설치
 
 - 8GB 이상 Micro SD 카드 사용
