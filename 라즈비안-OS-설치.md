@@ -1,0 +1,33 @@
+# 라즈비안 OS 다운로드
+최신버전 라즈비안 다운로드 : https://downloads.raspberrypi.org/raspbian_latest
+
+# 라즈비안 OS 설치
+
+- 8GB 이상 Micro SD 카드 사용
+- 다운로드 OS 이미지 사용
+- 설치과정은 약 10~15분 정도 소요
+
+# 환경 : Window 7,8,10
+
+- Etcher 다운로드 : https://www.balena.io/etcher/
+
+# 환경 : Mac 10
+
+- Terminal 열기
+- SD card 적용 Disk 확인
+
+```
+diskutil unmountDisk /dev/disk2
+sudo dd bs=1m if=2017-03-02-raspbian-jessie-lite.img of=/dev/rdisk2
+```
+
+라즈베리파이에서 시리얼 케이블 연결하여 사용하기
+
+- 많은 라즈베리파이 사용자가 시리얼 포트가 개방된 상태로 사용하고 있기에 기본적으로 "접속불가(disable)" 상태로 되어 있음
+- boot 파티션에서 config.txt 파일에 마지막에 다음 내용을 추가하여 접속 가능한 상태로 변경하여야함
+```
+#enable serial port
+enable_uart=1
+```
+- 윈도우 환경에서 notepad++를 활용하여 config.txt 파일을 수정
+
