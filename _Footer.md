@@ -1,1 +1,1 @@
-> 저자 : anhive
+Copyright(c) 2013 anhive All Rights Reserved.
