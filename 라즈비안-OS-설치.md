@@ -33,3 +33,4 @@ enable_uart=1
 
 - 이후에 SD카드를 라즈베리파이에 SD 카드 포트에 삽입 후 다음 사진과 같이 시리얼 케이블을 연결 후 사용
 
+![image](https://user-images.githubusercontent.com/36920367/58283319-f64f8c00-7de2-11e9-955f-33141874b537.png)
