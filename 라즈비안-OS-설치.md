@@ -56,3 +56,17 @@ enable_uart=1
 - 접속된 모습
 
 ![image](https://user-images.githubusercontent.com/36920367/58283611-ac1ada80-7de3-11e9-9726-9d890e422455.png)
+
+### MAC : Terminal에서 연결
+```
+screen /dev/tty.usbserial 115200
+```
+
+### 라즈베리파이에 로그인하기
+
+- 라즈베리파이는 기본 패스워드는 raspberry로 설정이 되어있음.
+
+```
+id : pi
+password : raspberry
+```
