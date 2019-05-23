@@ -43,3 +43,12 @@ enable_uart=1
 - 압축 해제 후 PL2303_Prolific_DriverInstaller_v1160.exe 설치
 ### Mac
 - 유사
+
+# 라즈베리파이 연결
+
+### Window : PUTTY를 설치하여 연결
+- [Putty](https://tartarus.org/~simon/putty-snapshots/x86/putty.exe) 터미널로 라즈베리파이와 연결하기
+- 윈도우 검색창에서 "devmgmt.msc" 나 "장치 관리자" 입력하여 장치관리자 열고 컴포트 확인(COM5)
+
+![image](https://user-images.githubusercontent.com/36920367/58283573-93122980-7de3-11e9-9733-9a5a2e18d9ea.png)
+![image](https://user-images.githubusercontent.com/36920367/58283588-9b6a6480-7de3-11e9-9811-90aee3afd342.png)
