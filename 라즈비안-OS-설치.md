@@ -35,4 +35,11 @@ enable_uart=1
 
 ![image](https://user-images.githubusercontent.com/36920367/58283319-f64f8c00-7de2-11e9-955f-33141874b537.png)
 ![image](https://user-images.githubusercontent.com/36920367/58283368-0f583d00-7de3-11e9-8b4c-4f527c5f4e3c.png)
-![image](https://user-images.githubusercontent.com/36920367/58283378-18e1a500-7de3-11e9-9ebc-ccac335962c7.png)
+
+# USB to Serial 드라이버 설치
+
+###Windows 7,8,10
+- [PL2303 드라이버 설치]()
+- 압축 해제 후 PL2303_Prolific_DriverInstaller_v1160.exe 설치
+###Mac
+- 유사
