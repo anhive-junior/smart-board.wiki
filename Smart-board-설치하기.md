@@ -22,10 +22,11 @@ Smart-board 프로그램을 설치하기 전에 라즈비안 OS 설치하기 과
 - local time 적용 ( Asia / Seoul )
 - Interface 사용 ( SSH, VNC, Serial 활성화 )
 
+```
 #confirm_to_continue "step.1 to set personalization(raspi-config)"
- 
+
 #set personalization
 sudo raspi-config
 #end of script
-
+```
 
