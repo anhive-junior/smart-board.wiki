@@ -122,4 +122,4 @@ sudo raspi-config
 sudo reboot
 ```
 
-# [Smart-board 설치하기](https://github.com/anhive-junior/smart-board/wiki/Smart-board-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0)
+# > [Smart-board 설치하기](https://github.com/anhive-junior/smart-board/wiki/Smart-board-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0)
