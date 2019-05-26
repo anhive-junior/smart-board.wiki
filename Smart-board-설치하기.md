@@ -351,10 +351,12 @@ sudo ln res/feh.sh /etc/hive/signage/feh.sh
 sudo ln res/omx.sh /etc/hive/signage/omx.sh
 sudo chmod -R 775 /etc/hive/signage
 ls -la /etc/hive/signage/
+# end of script
 ```
 ## 7.7. 시스템 환경에 연결
 
 ```
+#set system env
 sudo mkdir -p /etc/hive/default
 sudo ln -sfT ~/smart-board /etc/hive/default/signage
 ls -al /etc/hive/default/signage
