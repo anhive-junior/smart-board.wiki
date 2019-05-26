@@ -214,7 +214,6 @@ SS="
  
 </keyboard>
 "
-#echo "$SS" | utrim > src.txt
 echo "$SS" > src.txt
  
 # raspbian version compatible
@@ -447,7 +446,7 @@ auth_algs=3
 macaddr_acl=0
 "
  
-echo "$SS" | utrim > ~/ap/hostapd_sign.conf
+echo "$SS" > ~/ap/hostapd_sign.conf
 sed -i "s/ //g" ~/ap/hostapd_sign.conf
 # set said with hostname 
 sed -i "s/ssid=AnHive/ssid=$(hostname)/g" ~/ap/hostapd_sign.conf
@@ -696,7 +695,7 @@ else
 fi
 "
  
-echo "$SS" | utrim > ~pi/ap/set_ap.sh
+echo "$SS" > ~pi/ap/set_ap.sh
 sed -i 's/\\!\/bin/!\/bin/' ~pi/ap/set_ap.sh
 chmod 755 ~pi/ap/set_ap.sh
 sudo cp ~pi/ap/set_ap.sh /etc/hive/bin/set_ap.sh
