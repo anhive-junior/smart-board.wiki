@@ -51,6 +51,8 @@ grep disable_overscan /boot/config.txt
 sudo raspi-config
 ```
 
+> WI-FI 국가코드는 GB [Britian UK] 를 선택해주시길 바랍니다.
+
 ![2. Network Options 선택](https://user-images.githubusercontent.com/36920367/58378509-0a0c1580-7fd0-11e9-96ec-1761bfe96504.png)
 
 ![N2 Wi-fi](https://user-images.githubusercontent.com/36920367/58378578-3a07e880-7fd1-11e9-881d-7276864670d9.png)
