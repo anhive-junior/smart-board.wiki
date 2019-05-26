@@ -39,3 +39,5 @@ rm smb.tmp
 tail /etc/samba/smb.conf
 # end of script
 ```
+
+# > [smart-board 설치 스크립트로 돌아가기](https://github.com/anhive-junior/smart-board/wiki/Smart-board-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0#4-%EC%98%B5%EC%85%98-samba-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0--%ED%8C%8C%EC%9D%BC%EC%9D%84-pc%EC%99%80-%EA%B3%B5%EC%9C%A0%ED%95%98%EA%B8%B0)
