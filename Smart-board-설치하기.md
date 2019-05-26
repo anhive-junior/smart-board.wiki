@@ -42,7 +42,7 @@ grep disable_overscan /boot/config.txt
 #end of script
 ```
 
-## 1.4. WIFI 연결하기
+## 2. WIFI 연결하기
 
 ```
 sudo raspi-config
@@ -65,4 +65,47 @@ ifconfig
 
 정상적으로 wlan0에서 아이피가 올라오는지 확인.
 
-# 2. Raspbian 아카이브 서버 설정
+# 3. Raspbian 아카이브 서버 설정
+
+## 3.1. KAIST 아카이브 서버로 변경
+
+- 라즈베리파이 자료는 영국에 있고, 이를 한국에서 이용하려면 속도가 낮습니다. 최근에는 harukasan 라즈비안 아카이브 서버가 국내에서 자료를 업데이트할 떄 서버로 자동으로 연결이 되어서 서비스를 받을 수 있습니다. 만약 harukasan 서버가 느리다면 해당 스크립트에서 kaist 서버로 변경하고 사용하시길 바랍니다.
+
+```
+#confirm_to_continue "step.3 to set RASPBIAN mirror [KAIST]"
+ 
+module=$(head -n 1 /etc/apt/sources.list | awk '{print $3}')
+echo "deb http://ftp.kaist.ac.kr/raspbian/raspbian/ $module main contrib non-free rpi" > /run/shm/s.d
+cat /run/shm/s.d
+if [ -e /etc/apt/sources.list.org ]
+then
+	sudo cp /etc/apt/sources.list.org /etc/apt/sources.list 
+else
+  	sudo cp /etc/apt/sources.list /etc/apt/sources.list.org
+fi
+ 
+sudo sh -c "sed -i 's/deb http/#deb http/g' /etc/apt/sources.list"
+sudo sh -c "cat /run/shm/s.d /etc/apt/sources.list > /etc/apt/sources.list.net"
+cat /etc/apt/sources.list.net
+sudo sh -c "cat /run/shm/s.d /etc/apt/sources.list > /etc/apt/sources.list.net"
+sudo mv /etc/apt/sources.list.net /etc/apt/sources.list
+ 
+echo "===================="
+cat /etc/apt/sources.list
+# end of script
+```
+
+## 3.2 로컬 아카이브 서버 사용하기
+
+- 학교 실습과정에서 인터넷 접속이 불가능한 경우가 있습니다.
+- 준비된 서버 박스 (RPi-wifihive)에서 설치파일을 이용하여 설치할 수 있습니다.
+
+```
+# use this script as the internet is not available
+if ping -q -c 1 -W 1 8.8.8.8 >/dev/null; then
+  echo "Internet is up"
+else
+  sudo sh -c "echo '192.168.200.1  ftp.kaist.ac.kr' >> /etc/hosts"
+fi
+# end of script
+```
