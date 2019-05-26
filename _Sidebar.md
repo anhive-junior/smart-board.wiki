@@ -9,4 +9,4 @@
 
 **기타(etc)**
 
-* [삼바 설치하기]()
+* [삼바 설치하기](https://github.com/anhive-junior/smart-board/wiki/Samba%20%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0)
