@@ -95,17 +95,24 @@ cat /etc/apt/sources.list
 # end of script
 ```
 
-## 3.2 로컬 아카이브 서버 사용하기
+## 3.2. 최신 패키지 아카이브 정보 갱신
 
-- 학교 실습과정에서 인터넷 접속이 불가능한 경우가 있습니다.
-- 준비된 서버 박스 (RPi-wifihive)에서 설치파일을 이용하여 설치할 수 있습니다.
+- 설치 자료를 변경된 서버로부터 참조할 수 있도록 정보를 업데이트 합니다.
 
 ```
-# use this script as the internet is not available
-if ping -q -c 1 -W 1 8.8.8.8 >/dev/null; then
-  echo "Internet is up"
-else
-  sudo sh -c "echo '192.168.200.1  ftp.kaist.ac.kr' >> /etc/hosts"
-fi
+# change archive information
+ 
+sudo apt-get update
+# sudo apt-get -y upgrade
+sudo apt-get clean
+#notice 3 "RASPBIN updated"
+sudo reboot
+ 
 # end of script
 ```
+
+4. (옵션) Samba 설치하기 : 파일을 PC와 공유하기
+
+- [삼바 설치하기]()
+
+5. 
