@@ -722,19 +722,8 @@ sudo apt-get -y install evtest imagemagick miniupnpc
  
 # end of script
 ```
-## 9.2. 로컬 아카이브 사용환경 해제
-```
-#recover the hosts information
-if grep 192.168.200.1 /etc/hosts >/dev/null; then
-  grep -v 192.168.200.1 /etc/hosts > tmp.host
-  sudo sh -c "cat tmp.host > /etc/hosts"
-  rm tmp.host
-else
-  echo "192.168.200.1 is not exist"
-fi
-# end of script
-```
-## 9.3. 무선공유기 활성화
+
+## 9.2. 무선공유기 활성화
 ```
 #enable(start) WiFi
 cd ~/ap
