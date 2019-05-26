@@ -6,3 +6,4 @@
 **기타(etc)**
 
 * [삼바 설치하기](https://github.com/anhive-junior/smart-board/wiki/Samba%20%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0)
+* [일괄 설치 프로그램](https://github.com/anhive-junior/smart-board/wiki/Smart-board-%EC%9D%BC%EA%B4%84-%EC%84%A4%EC%B9%98-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8)
