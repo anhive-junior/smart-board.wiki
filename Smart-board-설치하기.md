@@ -265,9 +265,11 @@ sudo mkdir -p /etc/hive
 ## 7.2. 디지털 액자 설치
 
 ```
+# install smart-board program
 cd ~
 git clone https://github.com/anhive-junior/smart-board.git
 cd ~/smart-board
+# end of script
 ```
 
 ## 7.3. rinput : 원격 입력 프로그램 설치
