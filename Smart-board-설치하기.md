@@ -198,6 +198,7 @@ sudo apt-get -y install feh omxplayer
 - 라즈베리파이 화면에서 슬라이드 쇼를 실행할 수 있는 단축키를 설정합니다.
 
 > Ctrl+Alt+f  : 슬라이드 쇼
+
 > Ctrl+Alt+o  : 비디오 플레이어
 
 ```
