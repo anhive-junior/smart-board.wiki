@@ -278,7 +278,7 @@ cd ~/smart-board
 ```
 #remote key input
 cd ~
-ln -s ~/smart-board/.installer/core/rinput ./ && cd ~/rinput
+ln -sfT ~/smart-board/.installer/core/rinput ./ && cd ~/rinput
 make
 sudo make install
 q
@@ -289,7 +289,7 @@ q
 
 ```
 # schedule job
-ln -s ~/smart-board/.installer/core/scheduler ./ && cd ~/scheduler
+ln -sfT ~/smart-board/.installer/core/scheduler ./ && cd ~/scheduler
 cp Makefile_pi Makefile
 make
 sudo make install
@@ -307,7 +307,7 @@ sudo service timeworks start
 ```
 # signage configuration
 cd ~
-ln -s ~/smart-board ~/signage && cd ~/signage
+ln -sfT ~/smart-board ~/signage && cd ~/signage
 # end of script
 ```
 
