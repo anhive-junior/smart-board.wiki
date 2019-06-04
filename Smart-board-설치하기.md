@@ -278,7 +278,7 @@ cd ~/smart-board
 ```
 #remote key input
 cd ~
-ln -sfT ~/smart-board/.installer/core/rinput ./ && cd ~/rinput
+ln -sfT ~/smart-board/.installer/core/rinput ./rinput && cd ~/rinput
 make
 sudo make install
 q
@@ -289,7 +289,8 @@ q
 
 ```
 # schedule job
-ln -sfT ~/smart-board/.installer/core/scheduler ./ && cd ~/scheduler
+cd ~
+ln -sfT ~/smart-board/.installer/core/scheduler ./scheduler && cd ~/scheduler
 cp Makefile_pi Makefile
 make
 sudo make install
