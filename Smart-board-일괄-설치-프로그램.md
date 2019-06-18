@@ -29,5 +29,5 @@ git clone https://github.com/anhive-junior/smart-board
 ### auto installing, - 자동 설치 스크립트 실행
 ```
 cd ~/smart-board/.installer/
-bash install_strech.sh
+bash install.sh
 ```
