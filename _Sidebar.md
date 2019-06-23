@@ -1,7 +1,7 @@
 **Smart-board 설치**
 
 * [라즈비안 OS 설치](https://github.com/anhive-junior/smart-board/wiki/%EB%9D%BC%EC%A6%88%EB%B9%84%EC%95%88-OS-%EC%84%A4%EC%B9%98)
-* [Smart-board 설치](https://github.com/anhive-junior/smart-board/wiki/Smart-board-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0)
+* [Smart-board 설치](https://github.com/anhive-junior/smart-board/wiki/Install-Smart-Board)
 
 **기타(etc)**
 
