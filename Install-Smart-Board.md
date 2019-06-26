@@ -170,8 +170,7 @@ sudo apt-get -y install php libapache2-mod-php php-mcrypt php-gd
 
 ```
 #set for file transfer bigger then 2M
-phpini="/etc/php/7.0/apache2/php.ini"
-[ ! -f "$phpini" ] && phpini="/etc/php/7.3/apache2/php.ini"
+phpini=$(find /etc/php/*/apache2 -name php.ini)
 sudo sed -i 's/post_max_size = .M/post_max_size = 2G/' $phpini
 grep "post_max_size =" $phpini
 sudo sed -i 's/upload_max_filesize = .M/upload_max_filesize = 2G/' $phpini
