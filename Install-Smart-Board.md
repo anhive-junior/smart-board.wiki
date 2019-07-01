@@ -315,7 +315,8 @@ ln -sfT ~/smart-board ~/signage && cd ~/signage
 # set default landing page
 cd ~/signage/.installer
 sudo ln -sfT ~/smart-board /var/www/signage
-sudo cp res/index.html /var/www/index.html
+sudo ln -sfT ~/smart-board/.installer/res/index.html /var/www/index.html
+
  
 # set permission
 chmod -R g+w ~/signage/custom/sample
