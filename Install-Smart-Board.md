@@ -48,7 +48,8 @@ grep disable_overscan /boot/config.txt
 ## 2. WIFI 연결하기
 
 ```
-sudo raspi-config
+# 밑에 명령어를 입력하여 Wi-Fi를 연결합니다.
+# $ sudo raspi-config
 ```
 
 > WI-FI 국가코드는 GB [Britian UK] 를 선택해주시길 바랍니다.
@@ -62,8 +63,8 @@ sudo raspi-config
 ![패스워드 입력](https://user-images.githubusercontent.com/36920367/58378630-f9f53580-7fd1-11e9-909e-6944d6d2eb9f.png)
 
 ```
-## 입력 후 wi-fi가 잡히는지 확인하기
-ifconfig
+# 입력 후 wi-fi가 잡히는지 확인하기
+# $ ifconfig
 ```
 
 ![image](https://user-images.githubusercontent.com/36920367/58378640-2b6e0100-7fd2-11e9-8b3a-8d501e73c8ea.png)
