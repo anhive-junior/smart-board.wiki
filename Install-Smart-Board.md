@@ -716,11 +716,8 @@ sudo sh -c "echo 'www-data ALL = NOPASSWD: /etc/hive/bin/set_ap.sh' >> /etc/sudo
 
 ```
 #start AP
-#confirm_to_continue "step.9 to change to AP mode"
- 
 cd ~
 sudo apt-get -y install evtest imagemagick miniupnpc
- 
 # end of script
 ```
 
@@ -740,7 +737,6 @@ cd ~
 ## 10.1. 무선공유기 종료
 ```
 #stop AP
-#confirm_to_continue "step.10 to connect internet with new WiFi"
 
 #disable(stop) AP 
 cd ~/ap
