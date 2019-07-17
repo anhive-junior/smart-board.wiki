@@ -26,8 +26,7 @@ Smart-board 프로그램을 설치하기 전에 라즈비안 OS 설치하기 과
 - Interface 사용 ( SSH, VNC, Serial 활성화 )
 
 ```
-#confirm_to_continue "step.1 to set personalization(raspi-config)"
-
+##### be smart
 #set personalization
 sudo raspi-config
 #end of script
@@ -78,7 +77,7 @@ grep disable_overscan /boot/config.txt
 - 라즈베리파이 자료는 영국에 있고, 이를 한국에서 이용하려면 속도가 낮습니다. 최근에는 harukasan 라즈비안 아카이브 서버가 국내에서 자료를 업데이트할 떄 서버로 자동으로 연결이 되어서 서비스를 받을 수 있습니다. 만약 harukasan 서버가 느리다면 해당 스크립트에서 kaist 서버로 변경하고 사용하시길 바랍니다.
 
 ```
-#confirm_to_continue "step.3 to set RASPBIAN mirror [KAIST]"
+##### be smart
  
 module=$(head -n 1 /etc/apt/sources.list | awk '{print $3}')
 echo "deb http://ftp.kaist.ac.kr/raspbian/raspbian/ $module main contrib non-free rpi" > /run/shm/s.d
@@ -130,6 +129,7 @@ sudo reboot
 - 웹 서버에 여러 사람이 동시에 라즈베리파이를 사용할 수 있도록 합니다.
 
 ```
+##### be smart
 # start web
 # confirm_to_continue "step.5 to install web server(APACHE)"
 
@@ -187,6 +187,7 @@ grep "upload_max_filesize =" $phpini
 - 비디오 플레이어 : omxplayer
 
 ```
+##### be smart
 #confirm_to_continue "step.6 to install multimedia application(FEH)"
  
 sudo apt-get -y install feh omxplayer
@@ -253,7 +254,7 @@ rm src.txt
 - 인터넷 액자를 관리하기 위한 기본 위치 지정
 
 ```
-#start Surprisebox
+##### be smart
 # confirm_to_continue "step.7 to install Internet Photo frame(SurpriseBox)"
  
 # set hive package space
@@ -377,21 +378,11 @@ fi
 # end of script
 ```
 
-## 7.9. 라즈베리파이 네트워크 모니터링 응용 프로그램 설치
-
-```
-# additional network packages
-sudo apt-get -y install conntrack
-# end of script
-```
-
-## 7.10. 종속포털 접속 네트워크 관리
+## 7.9. 종속포털 접속 네트워크 관리
 ```
 #set network controls
 cd ~/signage/.installer
 sudo mkdir -p /etc/hive/bin
-sudo cp res/cutconnect /etc/hive/bin/cutconnect
-sudo cp res/rmtrack /etc/hive/bin/rmtrack
 sudo cp res/shellcmd /etc/hive/bin/shellcmd
 sudo chmod -R 755 /etc/hive/bin
 cd ~
@@ -400,9 +391,6 @@ cd ~
 
 ```
 #set super user permitions
-sudo sh -c "echo 'www-data ALL = NOPASSWD: /etc/hive/bin/rmtrack' >> /etc/sudoers.d/sign_sudoers"
-sudo sh -c "echo 'www-data ALL = NOPASSWD: /etc/hive/bin/cutconnet' >> /etc/sudoers.d/sign_sudoers"
-sudo sh -c "echo 'www-data ALL = NOPASSWD: /sbin/iptables' >> /etc/sudoers.d/sign_sudoers"
 sudo sh -c "echo 'www-data ALL = NOPASSWD: /usr/sbin/arp' >> /etc/sudoers.d/sign_sudoers"
  
 cat /etc/sudoers.d/sign_sudoers
@@ -416,6 +404,7 @@ cat /etc/sudoers.d/sign_sudoers
 ## 8.1. 무선공유기 패키지(hostapd) 설치
 
 ```
+##### be smart
 #confirm_to_continue "step.8 to insall AP applications(HOSTAP)"
 cd ~
 sudo apt-get -y install hostapd
@@ -715,7 +704,8 @@ sudo sh -c "echo 'www-data ALL = NOPASSWD: /etc/hive/bin/set_ap.sh' >> /etc/sudo
 - 라우터 인터넷 연결 포트 형성 : miniupnpc
 
 ```
-#start AP
+##### be smart
+# install additional program
 cd ~
 sudo apt-get -y install evtest imagemagick miniupnpc
 # end of script
@@ -723,6 +713,7 @@ sudo apt-get -y install evtest imagemagick miniupnpc
 
 ## 9.2. 무선공유기 활성화
 ```
+##### be smart wifi
 #enable(start) WiFi
 cd ~/ap
 sudo ./set_ap.sh enable
