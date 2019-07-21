@@ -42,15 +42,8 @@ sudo sed -i.old 's/#disable_overscan=1/disable_overscan=1/g' /boot/config.txt
 grep disable_overscan /boot/config.txt
 
 # HDMI hotplugin configuration
-SS="
-hdmi_force_hotplug=1
-hdmi_force_mode=1
-hdmi_drive=2
-hdmi_group=1
-hdmi_mode=16
-"
-sudo sh -c "echo '$SS' >> /boot/config.txt
-
+sudo sed -i.old 's/#hdmi_force_hotplug=1/hdmi_force_hotplug=1/g' /boot/config.txt
+sudo sed -i.old 's/#hdmi_drive=2/hdmi_drive=2/g' /boot/config.txt
 #end of script
 ```
 
