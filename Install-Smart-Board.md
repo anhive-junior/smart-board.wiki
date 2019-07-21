@@ -32,7 +32,7 @@ sudo raspi-config
 #end of script
 ```
 
-## 1.3. 스크린 테두리 없애기
+## 1.3. 스크린 테두리 없애기 및 HDMI 핫플러그인 설정
 
 - 모니터의 전체화면을 사용할 수 있도록 환경정보를 수정합니다.
 
@@ -40,7 +40,17 @@ sudo raspi-config
 # remove frame of display
 sudo sed -i.old 's/#disable_overscan=1/disable_overscan=1/g' /boot/config.txt
 grep disable_overscan /boot/config.txt
- 
+
+# HDMI hotplugin configuration
+SS="
+hdmi_force_hotplug=1
+hdmi_force_mode=1
+hdmi_drive=2
+hdmi_group=1
+hdmi_mode=16
+"
+sudo sh -c "echo '$SS' >> /boot/config.txt
+
 #end of script
 ```
 
