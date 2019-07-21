@@ -107,12 +107,12 @@ cat /etc/apt/sources.list
 ```
 # change archive information
  
-sudo apt-get update
-# sudo apt-get -y upgrade
-sudo apt-get clean
+sudo apt update
+# sudo apt -y upgrade
+sudo apt clean
 #notice 3 "RASPBIN updated"
-sudo reboot
- 
+#sudo reboot
+
 # end of script
 ```
 
@@ -133,7 +133,7 @@ sudo reboot
 # start web
 # confirm_to_continue "step.5 to install web server(APACHE)"
 
-sudo apt-get -y install apache2
+sudo apt -y install apache2
 # end of script
 ```
 
@@ -162,8 +162,8 @@ sudo usermod -a -G video www-data && id www-data
 
 ```
 # set php server
-# sudo apt-get -y install php5 libapache2-mod-php5 php5-mcrypt php5-gd
-sudo apt-get -y install php libapache2-mod-php php-mcrypt php-gd
+# sudo apt -y install php5 libapache2-mod-php5 php5-mcrypt php5-gd
+sudo apt -y install php libapache2-mod-php php-mcrypt php-gd
 # end of script
 ```
 
@@ -190,7 +190,7 @@ grep "upload_max_filesize =" $phpini
 ##### be smart
 #confirm_to_continue "step.6 to install multimedia application(FEH)"
  
-sudo apt-get -y install feh omxplayer
+sudo apt -y install feh omxplayer
 # end of script
 ```
 
@@ -407,7 +407,7 @@ cat /etc/sudoers.d/sign_sudoers
 ##### be smart
 #confirm_to_continue "step.8 to insall AP applications(HOSTAP)"
 cd ~
-sudo apt-get -y install hostapd
+sudo apt -y install hostapd
 # end of script
 ```
 
@@ -463,7 +463,7 @@ sudo ln -sfT ~/ap/hostapd_sign.conf /etc/hive/default/hostapd.conf
 ### 8.2.1. DHCP 설치
 ```
 #install dhcp server
-sudo apt-get -y install isc-dhcp-server
+sudo apt -y install isc-dhcp-server
 # end of script
 ```
 
@@ -707,7 +707,7 @@ sudo sh -c "echo 'www-data ALL = NOPASSWD: /etc/hive/bin/set_ap.sh' >> /etc/sudo
 ##### be smart
 # install additional program
 cd ~
-sudo apt-get -y install evtest imagemagick miniupnpc
+sudo apt -y install evtest imagemagick miniupnpc
 # end of script
 ```
 
