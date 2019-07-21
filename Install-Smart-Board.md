@@ -32,7 +32,7 @@ sudo raspi-config
 #end of script
 ```
 
-## 1.3. 스크린 테두리 없애기 및 HDMI 핫플러그인 설정
+## 1.3. 스크린 테두리 없애기 및 GUI 설정
 
 - 모니터의 전체화면을 사용할 수 있도록 환경정보를 수정합니다.
 - 라즈비안 버스터 버전 이후, HDMI가 연결되지 않은 상태에서는 GUI 환경이 기본적으로 동작하지 않습니다. hdmi 설정을 통해서 라즈베리파이가 동작하고 있는 상태에서 무조건적으로 GUI 환경이 동작하게하는 작업입니다. 
@@ -45,6 +45,7 @@ grep disable_overscan /boot/config.txt
 # HDMI hotplugin configuration
 sudo sed -i.old 's/#hdmi_force_hotplug=1/hdmi_force_hotplug=1/g' /boot/config.txt
 sudo sed -i.old 's/#hdmi_drive=2/hdmi_drive=2/g' /boot/config.txt
+sudo sed -i.old 's/#hdmi_group=1/hdmi_group=0/g' /boot/config.txt
 #end of script
 ```
 
