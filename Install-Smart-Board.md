@@ -272,7 +272,7 @@ sudo mkdir -p /etc/hive
 ```
 # install smart-board program
 cd ~
-git clone https://github.com/anhive-junior/smart-board.git
+[ ! -d smart-board ] && git clone https://github.com/anhive-junior/smart-board.git
 cd ~/smart-board
 # end of script
 ```
