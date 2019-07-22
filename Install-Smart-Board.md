@@ -283,8 +283,8 @@ cd ~/smart-board
 cd ~
 ln -sfT ~/smart-board/.installer/core/rinput ./rinput && cd ~/rinput
 make
-sudo make install
-q
+sudo make install > /dev/null 2>&1 &	
+wait $! ## waiting 
 # end of script
 ```
 
@@ -295,9 +295,8 @@ q
 cd ~
 ln -sfT ~/smart-board/.installer/core/scheduler ./scheduler && cd ~/scheduler
 cp Makefile_pi Makefile
-make
-sudo make install
-q
+sudo make install > /dev/null 2>&1 &	
+wait $! ## waiting 
 
 sudo sh -c "echo -n > /etc/hive/tasks/schedule.tasks"
 sudo chmod 666 /etc/hive/tasks/schedule.tasks
