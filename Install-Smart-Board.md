@@ -1,6 +1,3 @@
-#### [일괄 설치 프로그램](https://github.com/anhive-junior/smart-board/wiki/Smart-board-%EC%9D%BC%EA%B4%84-%EC%84%A4%EC%B9%98-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8)
-> 일괄 설치 프로그램은 Smart-board 프로그램을 한 스크립트로 모아서 설치하는 것으로 써, Smart-board 프로그램을 빠르게 설치 해야할 시에 유용합니다.
-
 # Smart-board 설치하기
 
 Smart-board 프로그램을 설치하기 전에 라즈비안 OS 설치하기 과정을 거치셔야합니다.
