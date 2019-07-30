@@ -295,6 +295,7 @@ wait $! ## waiting
 cd ~
 ln -sfT ~/smart-board/.installer/core/scheduler ./scheduler && cd ~/scheduler
 cp Makefile_pi Makefile
+make
 sudo make install > /dev/null 2>&1 &	
 wait $! ## waiting 
 
