@@ -324,7 +324,6 @@ sudo ln -sfT ~/smart-board/.installer/res/index.html /var/www/index.html
  
 # set permission
 chmod -R g+w ~/signage/custom/sample
-chmod -R g+w ~/signage/validator
  
 # set folders
 mkdir -p ~/media/slide
