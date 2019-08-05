@@ -46,7 +46,7 @@ sudo sed -i.old 's/#hdmi_group=1/hdmi_group=0/g' /boot/config.txt
 #end of script
 ```
 
-# 1.4 USB 마운트 설정
+## 1.4 USB 마운트 설정
 
 ```
 SS="KERNEL!=\"sd[a-z][0-9]\", GOTO=\"media_by_label_auto_mount_end\"  
