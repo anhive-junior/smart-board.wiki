@@ -76,7 +76,11 @@ sudo udevadm control --reload-rules
 sed -i s/mount_on_startup=1/mount_on_startup=0/g ~/.config/pcmanfm/LXDE-pi/pcmanfm.conf
 sed -i s/mount_removable=1/mount_removable=0/g ~/.config/pcmanfm/LXDE-pi/pcmanfm.conf
 ```
+## 1.5. wpa_supplicant.conf 권한 설정
 
+```
+sudo chmod o+w /etc/wpa_supplicant/wpa_supplicant.conf
+```
 ## 2. WIFI 연결하기
 
 ```
