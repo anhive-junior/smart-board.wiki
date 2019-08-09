@@ -45,38 +45,7 @@ sudo sed -i.old 's/#hdmi_drive=2/hdmi_drive=2/g' /boot/config.txt
 sudo sed -i.old 's/#hdmi_group=1/hdmi_group=0/g' /boot/config.txt
 #end of script
 ```
-
-## 1.4. USB 마운트 설정
-
-```
-SS="KERNEL!=\"sd[a-z][0-9]\", GOTO=\"media_by_label_auto_mount_end\"  
-# Import FS infos  
-IMPORT{program}=\"/sbin/blkid -o udev -p %N\"  
-# Get a label if present, otherwise specify one  
-ENV{ID_FS_LABEL}!=\"\", ENV{dir_name}=\"pi/%E{ID_FS_LABEL}\"  
-ENV{ID_FS_LABEL}==\"\", ENV{dir_name}=\"usbhd-%k\"  
-# Global mount options  
-ACTION==\"add\", ENV{mount_options}=\"relatime\"
-# Filesystem-specific mount options  
-ACTION==\"add\", ENV{ID_FS_TYPE}==\"vfat|ntfs\", ENV{mount_options}=\"\$env{mount_options},utf8,gid=100,umask=000\"
-# Mount the device  
-ACTION==\"add\", RUN+=\"/bin/mkdir -p /media/%E{dir_name}\", RUN+=\"/bin/mount -o \$env{mount_options} /dev/%k /media/%E{dir_name}\"
-# Clean up after removal  
-ACTION==\"remove\", ENV{dir_name}!=\"\", RUN+=\"/bin/umount -l /media/%E{dir_name}\", RUN+=\"/bin/rmdir /media/%E{dir_name}\"
-# Exit  
-LABEL=\"media_by_label_auto_mount_end\"
-"
-echo "$SS" > a.aa 
-sudo sh -c "cat a.aa >> /etc/udev/rules.d/11-media-by-label-auto-mount.rules"
-rm a.aa
- 
-sudo udevadm control --reload-rules
-
-## raspberry pi pcmanfm automount modify
-sed -i s/mount_on_startup=1/mount_on_startup=0/g ~/.config/pcmanfm/LXDE-pi/pcmanfm.conf
-sed -i s/mount_removable=1/mount_removable=0/g ~/.config/pcmanfm/LXDE-pi/pcmanfm.conf
-```
-## 1.5. wpa_supplicant.conf 권한 설정
+## 1.4. wpa_supplicant.conf 권한 설정
 
 ```
 sudo chmod o+w /etc/wpa_supplicant/wpa_supplicant.conf
