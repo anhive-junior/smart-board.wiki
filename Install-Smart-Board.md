@@ -397,6 +397,7 @@ cd ~
 ```
 #set super user permitions
 sudo sh -c "echo 'www-data ALL = NOPASSWD: /usr/sbin/arp' >> /etc/sudoers.d/sign_sudoers"
+sudo sh -c "echo 'www-data ALL = NOPASSWD: /etc/hive/bin/shellcmd' >> /etc/sudoers.d/sign_sudoers"
  
 cat /etc/sudoers.d/sign_sudoers
 # end of script
