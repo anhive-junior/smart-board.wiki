@@ -696,7 +696,6 @@ echo "$SS" > ~pi/ap/set_ap.sh
 sed -i 's/\\!\/bin/!\/bin/' ~pi/ap/set_ap.sh
 chmod 755 ~pi/ap/set_ap.sh
 sudo cp ~pi/ap/set_ap.sh /etc/hive/bin/set_ap.sh
-sudo sh -c "echo 'www-data ALL = NOPASSWD: /etc/hive/bin/set_ap.sh' >> /etc/sudoers.d/sign_sudoers"
  
 #notice 8 "AP installed"
 # end of script
