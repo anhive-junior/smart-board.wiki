@@ -663,7 +663,7 @@ SS="
 #denyinterfaces wlan0 
 "
 echo "$SS" > ss.tmp
-sudo sh -c "cat ss.tmp  >> /etc/dhcpcd.conf"
+sudo sh -c "cat ss.tmp  >> /etc/dhcpcd.conf" && rm ss.tmp
 # end of script
 ```
 
