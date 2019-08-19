@@ -397,7 +397,7 @@ fi
 #set network controls
 cd ~/signage/.installer
 sudo mkdir -p /etc/hive/bin
-sudo cp res/shellcmd /etc/hive/bin/shellcmd
+sudo ln -s ~/signage/.installer/res/shellcmd /etc/hive/bin/shellcmd
 sudo chmod -R 755 /etc/hive/bin
 cd ~
 # end of script
