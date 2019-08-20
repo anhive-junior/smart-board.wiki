@@ -1,2 +1,6 @@
-test
-![image](https://user-images.githubusercontent.com/36920367/63335260-004c4100-c378-11e9-89a9-86da3ad6405a.png)
+1) 라즈베리파이 전원연결
+![20190820_182126](https://user-images.githubusercontent.com/33368973/63336038-671e2a00-c379-11e9-9e4b-c5acd10f6c01.jpg)
+전원연결부에 해당 어답터(micro usb 5pin)로 콘센트에 연결하세요 \
+유선모드로 사용하시려면 유선연결부에 인터넷케이블을 연결하세요
+* 유선연결을 하셨다면 3)을 그렇지 않다면 2)을 따라해주세요
+2) 
