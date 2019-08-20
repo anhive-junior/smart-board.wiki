@@ -309,17 +309,8 @@ sudo chmod 777 /etc/hive/tasks
 sudo service timeworks start
 # end of script
 ```
-## 7.5 broadcast : 안드로이드 자동 연결 프로그램 설치
-```
-# Android auto connect program
-cd ~
-ln -sfT ~/smart-board/.installer/core/broadcast ./broadcast && cd ~/broadcast
-make
-sudo make install > /dev/null 2>&1 &	
-wait $! ## waiting 
-# end of script
-```
-## 7.6. 디지털 액자 웹 서비스 설정
+
+## 7.5. 디지털 액자 웹 서비스 설정
 
 ```
 # signage configuration
@@ -356,7 +347,7 @@ sudo chmod -R 755 /media
 # end of script
 ```
 
-## 7.7. 슬라이드 쇼 및 비디오 플레이어 실행 스크립트 지정
+## 7.6. 슬라이드 쇼 및 비디오 플레이어 실행 스크립트 지정
 
 - 슬라이드쇼 관리프로그램을 통제가능한 디렉토리에 복제
 
@@ -369,7 +360,7 @@ sudo chmod -R 775 /etc/hive/signage
 ls -la /etc/hive/signage/
 # end of script
 ```
-## 7.8. 시스템 환경에 연결
+## 7.7. 시스템 환경에 연결
 
 ```
 #set system env
@@ -379,7 +370,7 @@ ls -al /etc/hive/default/signage
 # end of script
 ```
 
-## 7.9. startup 프로그램 등록
+## 7.8. startup 프로그램 등록
 
 ```
 # setup for startup
@@ -392,7 +383,7 @@ fi
 # end of script
 ```
 
-## 7.10. 종속포털 접속 네트워크 관리
+## 7.9. 종속포털 접속 네트워크 관리
 ```
 #set network controls
 cd ~/signage/.installer
