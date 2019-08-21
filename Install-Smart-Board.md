@@ -119,6 +119,9 @@ sudo apt clean
 #notice 3 "RASPBIN updated"
 #sudo reboot
 
+# remove the piwiz
+sudo apt remove --purge piwiz -y
+
 # end of script
 ```
 
