@@ -21,5 +21,5 @@
 4-3. 스마트폰을 라즈베리파이에 연결된 모니터에 표시된 와이파이에 접속해주세요
 5) 생성된 액자 아이콘을 선택해주세요\
 ![Screenshot_1566294731](https://user-images.githubusercontent.com/33368973/63338139-3809b780-c37d-11e9-8809-62e36249489a.png)\
-6) 이제 로그인을 하시고 즐기시면 됩니다!
-![Screenshot_1566294741](https://user-images.githubusercontent.com/33368973/63338141-3809b780-c37d-11e9-9e38-008a8f2df399.png)\
+6) 이제 로그인을 하시고 즐기시면 됩니다!\
+![Screenshot_1566294741](https://user-images.githubusercontent.com/33368973/63338141-3809b780-c37d-11e9-9e38-008a8f2df399.png)
